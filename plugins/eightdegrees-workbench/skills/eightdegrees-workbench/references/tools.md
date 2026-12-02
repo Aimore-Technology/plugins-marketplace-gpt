@@ -1,8 +1,8 @@
 # 8Degrees workbench tools by area
 
-Generated from the workbench's Platform MCP guide for beta 01 (2026-11-23). The tool list your connection shows is authoritative: it hides tools your permissions do not allow.
+Generated from the workbench's Platform MCP guide for beta 01 (2026-11-23), with the knowledge tools of 2026-12-02. The tool list your connection shows is authoritative: it hides tools your permissions do not allow.
 
-# All 61 tools
+# All 65 tools
 
 Tools marked **read** change nothing. Every other tool is a write and needs the
 permission shown.
@@ -70,7 +70,7 @@ permission shown.
 | `platform_resolve_commitment` | submit | Confirms a suggestion, or records a commitment as done, dropped, snoozed or reopened. |
 | `platform_extract_commitments` | submit | Reads one review task and stores the commitments it finds as suggestions. Nothing is tracked until confirmed. |
 
-## Knowledge base (16)
+## Knowledge base (20)
 
 | Tool | Permission | What it does |
 | --- | --- | --- |
@@ -81,7 +81,7 @@ permission shown.
 | `platform_get_knowledge_history` | read | How a Project's knowledge changed, and one change in full. |
 | `platform_propose_knowledge` | submit | Proposes knowledge with at least one real source. An operator accepts or rejects it in the workbench. |
 | `platform_list_knowledge_proposals` | submit | **Read.** Lists the proposals this connection made, with their status. |
-| `platform_get_knowledge_dropbox` | read | **Read.** Shows the Dropbox project folder a knowledge project reads and the import state of each current file, with a link to the file. |
+| `platform_get_knowledge_dropbox` | read | **Read.** Shows the Dropbox project folder a knowledge project reads, the import state of each current file with a link to the file, and how many suggested changes wait. |
 | `platform_link_knowledge_dropbox` | submit | Links a knowledge project to a Dropbox project folder, changes it, or unlinks it (omit `folder`), without importing. |
 | `platform_create_knowledge_project` | configure | Creates a knowledge Project of kind Project (`[Project]` name) or Org (`[Org]` name). |
 | `platform_rename_knowledge_project` | configure | Renames a Project or changes its kind; the name keeps a `[Project]` or `[Org]` prefix. |
@@ -89,7 +89,11 @@ permission shown.
 | `platform_write_knowledge` | submit | Adds knowledge directly with at least one source; it is saved unconfirmed. |
 | `platform_list_knowledge_proposals_for_review` | read | **Read.** Lists every proposal in a Project, whoever made it. |
 | `platform_decide_knowledge_proposal` | review | Accepts or rejects a proposal with a reason. |
-| `platform_import_knowledge_from_dropbox` | submit | Reads the next new, changed or failed file of the linked folder and proposes the knowledge it states, each with a quote and a link to the file. One file per call; an operator decides every proposal. |
+| `platform_import_knowledge_from_dropbox` | submit | Reads the next new, changed or failed file of the linked folder and proposes the knowledge it states, each with a quote and a link to the file. When a file changed or left the folder, it also suggests amending or retiring the knowledge taken from it. One step per call; an operator decides every proposal and every change. |
+| `platform_list_knowledge_changes` | read | **Read.** Lists the changes an import suggested to existing knowledge: Amend (replace with what the new file revision states) or Retire (withdraw), with the reason and the file. |
+| `platform_decide_knowledge_change` | review | Accepts or rejects a suggested change with a reason. Accepting replaces or withdraws the knowledge; the old version stays in the history. |
+| `platform_get_knowledge_auto_import` | read | **Read.** Shows the automatic Dropbox import: on or off, the daily limit of AI requests, today's count and the last pass. |
+| `platform_configure_knowledge_auto_import` | configure | Turns the automatic import on or off, or changes its daily limit (1 to 1000). Turning it on sends new and changed project files to the AI service without anyone asking; it then acts for the person who made the connection. |
 
 ## Notifications (3)
 

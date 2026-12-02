@@ -4,9 +4,9 @@ Private marketplace for the 8Degrees sales workbench. It lists one plugin.
 
 | Plugin | Version | What it does |
 | --- | --- | --- |
-| `eightdegrees-workbench` | 0.1.0-beta.1 | Connects an assistant to the workbench's business MCP server and adds one skill for using its tools. |
+| `eightdegrees-workbench` | 0.1.0-beta.2 | Connects an assistant to the workbench's business MCP server and adds one skill for using its tools. |
 
-See the [plugin instructions](plugins/eightdegrees-workbench/README.md) and the [release record](docs/release-0.1.0-beta.1.md).
+See the [plugin instructions](plugins/eightdegrees-workbench/README.md) and the [release record](docs/release-0.1.0-beta.2.md).
 
 ## Local install
 

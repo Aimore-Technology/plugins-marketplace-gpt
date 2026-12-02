@@ -1,11 +1,11 @@
 # 8Degrees Workbench (beta 01)
 
-Connects your assistant to the 8Degrees sales workbench through its business MCP server and teaches it how to work there safely. Version 0.1.0-beta.1, released with workbench beta 01 on 2026-11-23.
+Connects your assistant to the 8Degrees sales workbench through its business MCP server and teaches it how to work there safely. Version 0.1.0-beta.2 of 2026-12-02; first released with workbench beta 01 on 2026-11-23.
 
 ## What it contains
 
 - `.mcp.json`: the business MCP server of the Demo workbench, `https://act.demo.starfield.com.au/portal/mcp/platform`. It signs in with OAuth through the workbench; the plugin holds no credentials.
-- `skills/eightdegrees-workbench`: how to use the 61 `platform_*` tools: starting a session, the review and approval rules, the reply-language and SMS rules, common jobs, permissions and errors. `references/tools.md` lists every tool by area.
+- `skills/eightdegrees-workbench`: how to use the 65 `platform_*` tools: starting a session, the review and approval rules, the reply-language and SMS rules, common jobs, permissions and errors. `references/tools.md` lists every tool by area.
 
 ## Connecting
 
