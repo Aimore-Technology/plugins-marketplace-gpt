@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "eightdegrees-workbench",
-  "version": "0.1.0-beta.1",
+  "version": "0.1.0-beta.2",
   "description": "Operate the 8Degrees sales workbench from your assistant through its business MCP server: see what waits, review and approve reply drafts and CRM Notes, prepare replies, record communications, resolve contacts, customer SMS, commitments, the daily brief, knowledge and notifications. Every customer send still needs an approval of the exact version. Beta 01; connects to the Demo workbench.",
   "author": {
     "name": "Aimore Technology",
